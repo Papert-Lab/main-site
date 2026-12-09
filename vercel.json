@@ -53,6 +53,11 @@
       "source": "/investing",
       "destination": "/investing/flourishing",
       "permanent": false
+    },
+    {
+      "source": "/engelbart-demo",
+      "destination": "https://mathetic.com/essays/engelbart/demo",
+      "permanent": false
     }
   ]
 }
